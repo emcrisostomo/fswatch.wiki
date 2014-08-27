@@ -1,6 +1,3 @@
-How to Use fswatch
-====
-
 Basic Usage
 ----
 
