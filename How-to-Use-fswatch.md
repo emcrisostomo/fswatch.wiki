@@ -17,7 +17,7 @@ Very often you wish to not only receive an event, but react to it.  The simplest
 
 Probably the simplest way to pipe `fswatch` to another program in order to respond to an event is using `xargs`:
 
-    $ fswatch -0 [opts] [paths] | xargs -0 -n 1 -I {} [command]
+    $ fswatch -0 [opts] [paths] | xargs -0 -I {} [command]
 
 This command performs the following operations:
 
