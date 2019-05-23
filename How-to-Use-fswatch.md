@@ -23,8 +23,7 @@ This command performs the following operations:
 
   * `fswatch -0` will split records using the `NUL` character.
   * `xargs -0` will split records using the `NUL` character. This is required to correctly match impedance with `fswatch`.
-  * `xargs -n 1` will invoke command every command. If you want to do it every `x` records, then use `xargs -n x`.
-  * `xargs -I {}` will substitute occurrences of `{}` in command with the parsed argument. If the command you are running does not need the event path name, just delete this option. If you prefer using another replacement string, substitute `{}` with yours.
+  * `xargs -I {}` will run the command once per record, substituting occurrences of `{}` in command with the parsed argument. If the command you are running does not need the event path name, just delete this option and add `-n 1` to ensure the command is run once per path. If you prefer using another replacement string, substitute `{}` with yours.
 
 Bubbling Events
 ====
