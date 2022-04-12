@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 `fswatch` is a file change monitor that receives notifications when the contents
 of the specified files or directories are modified.  `fswatch` implements four
 kinds of monitors:
